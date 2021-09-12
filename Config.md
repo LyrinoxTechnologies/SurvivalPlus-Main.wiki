@@ -26,7 +26,7 @@ MultiWorld:
   # Enable the SurvivalPlus resource pack for players
   EnableResourcePack: true
   # The link to the pack, you can put a custom link here if need be
-  ResourcePackURL: https://www.dropbox.com/s/fq6or9vvcup7wvd/SP-1.14v6.zip?dl=1
+  ResourcePackURL: 
   # Notify players when they log in if they deny the resource pack
   NotifyMessage: true
 
@@ -186,7 +186,7 @@ Mechanics:
 ### **THIRST**
 ***
 
-For a more detailed description of the thirst system, check out the [Hydration Wiki](https://github.com/VetheonGames/SurvivalPlus/wiki/Hydration)
+For a more detailed description of the thirst system, check out the [Hydration Wiki](https://github.com/skypixel-development/SurvivalPlus/wiki/Hydration)
 
 ```YAML
  Thirst:
@@ -237,7 +237,7 @@ For a more detailed description of the thirst system, check out the [Hydration W
 ### **ENERGY SYSTEM**
 ***
 
-For a more detailed explanation of the energy system, check out the [Energy Wiki](https://github.com/VetheonGames/SurvivalPlus/wiki/Energy)
+For a more detailed explanation of the energy system, check out the [Energy Wiki](https://github.com/skypixel-development/SurvivalPlus/wiki/Energy)
 
 ```YAML
     # Players will have an energy level out of 20, as it drops, players will get weak and suffer some bad effects
