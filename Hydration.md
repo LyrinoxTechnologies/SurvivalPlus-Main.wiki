@@ -37,7 +37,7 @@ Clean water will have a medium risk of getting poisoned. There's a couple of way
 
 ![](https://camo.githubusercontent.com/980caede1c739777616023ceb1ccb56edb2f8e014541287fcbf33974d53e9185/68747470733a2f2f692e696d6775722e636f6d2f71305579744a7a2e706e67)
 
-2. Throw a dirty water bottle in a furnace or smoker:
+2. Throw a dirty water bottle in a smoker:
 
 ![](https://camo.githubusercontent.com/c859ca135410017ce6431b7828994d76ec886e7f1a94796127d1173f2aaccd8a/68747470733a2f2f692e696d6775722e636f6d2f54364662696f302e706e67)
 
